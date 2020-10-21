@@ -26,7 +26,7 @@ Chaque touche du piano devra répondre au click et lancer la note correspondante
 
 ``` js
 const audio = document.createElement('audio')
-audio.src = 'mon_son.mp3
+audio.src = 'mon_son.mp3'
 
 audio.play()
 ```
