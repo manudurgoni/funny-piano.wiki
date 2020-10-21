@@ -2,6 +2,9 @@
 
 Pour cet exercice noté, vous allez créer un piano interactif. En cliquant sur les touches, une note sera jouée et un gif emoji aléatoire sera affiché.
 
+Vous avez le droit à 3 jokers. C’est à dire que vous pouvez me demander de l’aide trois fois dans le cadre de l’exercice. (si il y a un problème pour démarrer le projet, ce n’est pas comptabiliser comme joker)
+
+
 ![The emoji piano, la touche DO du piano est enfoncée et un emoji aléatoire au dessus](https://github.com/manudurgoni/funny-piano/blob/main/docs/demo.png?raw=true)
 
 
